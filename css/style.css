@@ -1,0 +1,50 @@
+.img-card-fit {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+}
+
+.img-cont {
+    height: 200px;
+    overflow: hidden;
+    background-color: beige;
+}
+
+.card-content{
+    height: 150px;
+    overflow: auto;
+}
+
+main {
+    min-height: calc(100vh - 100px);
+  }
+
+.checked{
+    color: orange;
+}
+
+.offcanvas-top{
+    height: fit-content;
+}
+
+/* Agregado para Japflix */
+.movie-item {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.movie-item:hover {
+    background-color: #495057 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.star-rating {
+    color: #ffc107;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+}
+
+.genre-badge {
+    margin: 2px;
+    font-size: 0.8rem;
+}

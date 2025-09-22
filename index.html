@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Japflix</title>
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+
+<body class="bg-dark">
+  <!-- Offcanvas para detalles de película -->
+  <div class="offcanvas offcanvas-top bg-dark text-white" tabindex="-1" id="movieDetails" aria-labelledby="movieDetailsLabel">
+    <div class="offcanvas-header border-bottom border-secondary">
+      <h5 class="offcanvas-title" id="movieDetailsLabel"><i class="fa fa-film me-2"></i>Detalles de la Película</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="row">
+        <div class="col-md-8">
+          <h4 id="movieTitle" class="text-primary"></h4>
+          <p id="movieOverview" class="text-light"></p>
+          <div id="movieGenres" class="mt-3"></div>
+        </div>
+        <div class="col-md-4 text-end">
+          <div class="dropdown">
+            <button class="btn btn-outline-light dropdown-toggle" type="button" id="movieInfoDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa fa-info-circle me-1"></i>Más información
+            </button>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="movieInfoDropdown">
+              <li><span class="dropdown-item-text"><i class="fa fa-calendar me-2"></i><strong>Año:</strong> <span id="movieYear"></span></span></li>
+              <li><span class="dropdown-item-text"><i class="fa fa-clock-o me-2"></i><strong>Duración:</strong> <span id="movieRuntime"></span> min</span></li>
+              <li><span class="dropdown-item-text"><i class="fa fa-money me-2"></i><strong>Presupuesto:</strong> $<span id="movieBudget"></span></span></li>
+              <li><span class="dropdown-item-text"><i class="fa fa-line-chart me-2"></i><strong>Ganancias:</strong> $<span id="movieRevenue"></span></span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <div class="text-center container">
+      <div class="row py-lg-3">
+        <div class="col-lg-6 col-md-8 mx-auto">
+          <h1 class="fw-light"><img src="img/japflix.png" alt=""></h1>
+          <input type="search" class="form-control" name="buscar" id="inputBuscar" placeholder="Ej.: The Lion King">
+          <button class="btn btn-primary m-2" id="btnBuscar">Buscar</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="album">
+      <ul class="list-group container" id="lista">
+      </ul>
+    </div>
+  </main>
+
+  <footer class="text-muted py-3">
+    <div class="container">
+      <p class="float-end mb-1">
+        <a href="#">Volver arriba</a>
+      </p>
+      <p class="mb-1">Este sitio forma parte de <a href="https://jovenesaprogramar.edu.uy/" target="_blank">
+          Jovenes a Programar</a>.
+      <p class="mb-1">Generado con fines estrictamente educativos.</p>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
